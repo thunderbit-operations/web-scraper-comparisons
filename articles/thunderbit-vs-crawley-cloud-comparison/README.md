@@ -2,19 +2,11 @@
 
 **Disclosure:** This article is produced by the Thunderbit operations team, which has a direct commercial interest in this comparison. We distinguish verified facts from opinions and cite current official or third-party sources where appropriate.
 
-**Last verified: 2026-07-27**
+Last fact-checked: July 28, 2026.
 
-“AI web scraper” is not a single product category. It is a convenient label for tools that can do very different jobs: help a person turn the page in front of them into a table, or run a managed crawling pipeline on a schedule. Thunderbit and Crawley Cloud sit on different sides of that line.
+## Quick Answer
 
-This is a documentation review, not a speed test. We did not run a saved same-site benchmark, so there is no honest basis here for claims about which tool is faster, more accurate, more reliable, or better at getting through a specific site’s defences. What we can compare is the workflow each product publicly documents.
-
-## The short version
-
-Evaluate **Thunderbit** when the task begins in a browser and the useful endpoint is a structured table for a sales, ecommerce, research, or operations workflow. Its [Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp) describes AI-assisted column suggestions, subpage enrichment, pagination and infinite-scroll automation, scheduling, and export to Excel, Google Sheets, Airtable, Notion, and CSV.
-
-Evaluate **Crawley Cloud** when the requirement is closer to a hosted data pipeline: a point-and-click builder that can also be driven through REST endpoints, with documented JavaScript rendering, proxy controls, schedules, change diffs, alerts, and stored datasets. Its [official homepage](https://crawleycloud.com/) describes exactly that shape of workflow.
-
-Neither is a universal winner. The deciding question is not “which scraper is best?” It is “where must the work run, who operates it, and where must the data go next?”
+**Thunderbit** and **Crawley Cloud** are no-code web-data extraction products for different operating tasks: browser-led extraction versus a hosted crawling pipeline. Evaluate [Thunderbit](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp) first when a business user wants AI-assisted extraction into a table, spreadsheet, Airtable, or Notion from the browser. Evaluate [Crawley Cloud](https://crawleycloud.com/#features) first when the job needs scheduled hosted crawling with documented API, SDK, CLI, webhook, storage, proxy, diff, or alert controls. Neither product is a universal winner, and because this documentation review did not run a saved same-site benchmark, it does not claim that either is faster, more accurate, more reliable, or more effective against a particular site’s access controls; test the authorized target, required output, and current plan before choosing.
 
 ## What each product says it is built to do
 
@@ -45,7 +37,15 @@ Those features make Crawley Cloud a reasonable tool to investigate for recurring
 | Programmatic use | Thunderbit’s pricing page links API, CLI, and MCP materials | Crawley documents REST, Python SDK, CLI, and webhooks | Confirm authentication, rate limits, and the exact endpoint or SDK. |
 | Output | Excel, Sheets, Airtable, Notion, and CSV are listed | CSV, XLSX, JSON, JSONL, XML, API, and object storage are listed | Map the output to the downstream system, not a generic checklist. |
 
+**Table sources:** [Thunderbit’s Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp), [Thunderbit pricing and developer links](https://thunderbit.com/pricing), and Crawley Cloud’s [product](https://crawleycloud.com/#features), [API](https://crawleycloud.com/#api), and [pricing](https://crawleycloud.com/#pricing) sections. These are vendor-documented capabilities, not independently benchmarked performance results.
+
 The table intentionally does not rank feature quality. Documentation tells us that a capability is advertised; it does not prove equal performance under a particular website’s markup, access rules, or bot controls. (That last part is where most “X vs Y” posts quietly wave their hands.)
+
+### Evidence limits that remain
+
+- **Normalized cost is unknown:** confirm both products’ current billing units, plan entitlements, overages, and the cost of the same representative workload; the captured sources do not support a cheaper-product conclusion.
+- **Comparative performance and access are unknown:** speed, accuracy, completeness, reliability, and access to a particular protected site require a saved same-site test on an authorized target.
+- **Production constraints require confirmation:** verify authentication, rate limits, retention, alert routing, support, and required feature availability on the current plan before deployment.
 
 ## Pricing: compare billing models only after you define the workload
 
