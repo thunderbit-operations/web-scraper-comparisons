@@ -1,97 +1,94 @@
 # Thunderbit vs Crawley Cloud: An Evidence-Based Comparison (2026)
 
-**Disclosure:** This article is produced by the Thunderbit operations team, which has a direct commercial interest in this comparison. We distinguish verified facts from opinions and cite current official or third-party sources where appropriate.
+**Disclosure:** This article is produced by the Thunderbit operations team, which has a direct commercial interest in this comparison. It distinguishes verified product facts from analysis and cites the relevant sources.
 
 Last fact-checked: July 28, 2026.
 
 ## Quick Answer
 
-**Thunderbit** and **Crawley Cloud** are no-code web-data extraction products for different operating tasks: browser-led extraction versus a hosted crawling pipeline. Evaluate [Thunderbit](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp) first when a business user wants AI-assisted extraction into a table, spreadsheet, Airtable, or Notion from the browser. Evaluate [Crawley Cloud](https://crawleycloud.com/#features) first when the job needs scheduled hosted crawling with documented API, SDK, CLI, webhook, storage, proxy, diff, or alert controls. Neither product is a universal winner, and because this documentation review did not run a saved same-site benchmark, it does not claim that either is faster, more accurate, more reliable, or more effective against a particular site’s access controls; test the authorized target, required output, and current plan before choosing.
+**Thunderbit** and **Crawley Cloud** are no-code web-data extraction products with different documented operating models. Choose **Thunderbit** when the work starts in Chrome and needs AI-assisted tabular extraction with direct export to Excel, Google Sheets, Airtable, Notion, or CSV. Choose **Crawley Cloud** when recurring collection must run as a hosted job with REST, a Python SDK, CLI, webhooks, object storage, cron schedules, diffs, or alerts. Both publish AI extraction and automation features; this documentation-based comparison does not rank their speed, accuracy, reliability, or access success on a particular site.
 
-## What each product says it is built to do
+| Requirement | Evidence-backed answer |
+|---|---|
+| Browser-led extraction into business tools | **Choose Thunderbit first.** Its published primary surface is a Chrome extension with AI field suggestions and direct business-data exports. |
+| Hosted recurring collection with operational controls | **Choose Crawley Cloud first.** It publishes hosted runs, schedules, diffs, alerts, object storage, REST, SDK, CLI, and webhook access. |
+| Programmatic extraction | **Both can fit.** Thunderbit publishes API, CLI, and MCP surfaces; Crawley Cloud publishes REST, Python SDK, CLI, webhooks, and stored datasets. |
+| Published paid entry figures | **No normalized price winner is established.** Crawley Cloud advertises paid plans from $9/month; Thunderbit Starter is $15 monthly or $108/year ($9/month equivalent), but the published units and included quotas differ. |
 
-### Thunderbit: browser-first AI extraction
+**Decision-table sources:** [Thunderbit Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp), [Thunderbit pricing](https://thunderbit.com/pricing), [API introduction](https://thunderbit.com/docs/introduction), [CLI](https://thunderbit.com/docs/cli), and [MCP](https://thunderbit.com/docs/mcp); [Crawley Cloud features](https://crawleycloud.com/#features), [API](https://crawleycloud.com/#api), [pricing](https://crawleycloud.com/#pricing), and [FAQ](https://crawleycloud.com/#faq).
 
-Thunderbit is presented as a Chrome extension. The publisher’s [Chrome Web Store description](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp) says it can use AI to suggest a table structure, extract data from pages, PDFs, and images, visit subpages for enrichment, and handle pagination or infinite scrolling. It also lists scheduled scraping and exports to common business destinations.
+## What each product is documented to do
 
-That positioning is important. A browser-first workflow is usually easiest to evaluate when a person is already looking at a directory, marketplace, catalog, search result, or other page and wants a reusable data table rather than a new crawler deployment. For example, a sales operator might need a list from a public directory in Google Sheets; an ecommerce analyst might want selected product fields in a spreadsheet; a researcher might want a structured table from a group of pages. These are examples of workflow fit, not a guarantee that every target is available or permitted to scrape.
+### Thunderbit: Chrome-first AI extraction with developer surfaces
 
-Thunderbit’s [pricing page](https://thunderbit.com/pricing) also advertises a Web Scraper API and links to API documentation, a CLI, and an MCP Server. So “browser extension” should not be read as “only browser extension.” It does mean, however, that teams should verify the exact feature, plan, access pattern, and consumption unit they need before treating an extension workflow as a server-side production pipeline.
+Thunderbit's official [Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp) identifies it as an AI web-scraping Chrome extension. The listing documents AI-suggested columns, extraction from web pages, PDFs, and images, subpage enrichment, pagination, infinite scroll, scheduled scraping, monitoring, and exports to Excel, Google Sheets, Airtable, Notion, and CSV.
 
-### Crawley Cloud: hosted crawler and delivery surface
+Thunderbit is not limited to the extension. Its [Open API documentation](https://thunderbit.com/docs/introduction) covers URL-to-Markdown distillation, schema-based structured extraction, asynchronous batch jobs, and webhooks. Thunderbit also publishes a standalone [CLI](https://thunderbit.com/docs/cli) and an [MCP server](https://thunderbit.com/docs/mcp). The published fit is therefore browser-led extraction with optional programmatic paths.
 
-Crawley Cloud calls itself a no-code web-scraping platform. Its [product page](https://crawleycloud.com/#features) says a user can paste a URL, click data on a live page, and let the product create selectors or auto-detect a list. The same page documents pagination and infinite-scroll support, versioned scrapers with rollback, and exports in CSV, XLSX, JSON, JSONL, and XML.
+### Crawley Cloud: hosted crawling and delivery controls
 
-The platform’s more distinctive published features are the operational controls around a crawler. Crawley Cloud says it offers headless-Chrome rendering for JavaScript-heavy pages, rotating proxies, geo-targeting, realistic headers, retries, throttling, and CAPTCHA handling. It also describes cron-based scheduling, run diffs, alerts when selectors break or data drifts, object-storage datasets, and REST, Python SDK, CLI, and webhook access. See the [API section](https://crawleycloud.com/#api) and [workflow overview](https://crawleycloud.com/#features).
+Crawley Cloud's official [feature page](https://crawleycloud.com/#features) describes a hosted, no-code scraper builder: a user pastes a URL, selects fields on a live page or uses auto-detection, and runs the crawl on Crawley Cloud's servers. The same source documents pagination, infinite scroll, versioned scrapers with rollback, and CSV, XLSX, JSON, JSONL, and XML exports.
 
-Those features make Crawley Cloud a reasonable tool to investigate for recurring, hosted collection jobs: price monitoring across many pages, data feeds for an internal process, or a crawl whose output needs to move through an API. They are not evidence that it can access every protected website or that it will meet a particular latency or completeness target. Those claims require an authorized pilot.
+Crawley Cloud also documents headless-Chrome rendering, rotating proxies, geo-targeting, retries, throttling, cron scheduling, run diffs, selector or data-drift alerts, and object-storage datasets. Its [API section](https://crawleycloud.com/#api) lists REST, a Python SDK, CLI, and webhooks, while its feature page documents natural-language extraction to structured JSON and page-to-Markdown output. These published controls make it the direct fit for a recurring crawl designed as a hosted data pipeline.
 
-## Feature comparison: what is documented
+## Feature comparison: explicit decisions from current documentation
 
-| Decision area | Thunderbit | Crawley Cloud | What to verify |
+| Decision area | Thunderbit | Crawley Cloud | Decision supported by the sources |
 |---|---|---|---|
-| Primary surface | Chrome extension with AI-assisted extraction | Hosted, no-code scraping platform | Does the job need to start in a person’s browser or run as a hosted process? |
-| Field setup | The store listing says AI can suggest columns and structure output | The site documents clicking live-page fields and auto-detecting lists | Test the actual target pages and required fields. |
-| Multi-page work | Subpage enrichment, pagination, and infinite scroll are listed | Pagination and infinite scroll are documented | Confirm login, rendering, and navigation behaviour on the target. |
-| Automation | The store listing describes scheduled scraping and monitoring | The site describes cron schedules, change diffs, and alerts | Check schedule limits, alert routing, and billing units. |
-| Programmatic use | Thunderbit’s pricing page links API, CLI, and MCP materials | Crawley documents REST, Python SDK, CLI, and webhooks | Confirm authentication, rate limits, and the exact endpoint or SDK. |
-| Output | Excel, Sheets, Airtable, Notion, and CSV are listed | CSV, XLSX, JSON, JSONL, XML, API, and object storage are listed | Map the output to the downstream system, not a generic checklist. |
+| Primary surface | Chrome extension with AI-assisted extraction | Hosted point-and-click scraper builder | Choose Thunderbit for work that begins with a person in Chrome; choose Crawley Cloud for a hosted job. |
+| Field setup | AI-suggested columns and tabular output | Visual field picker and list auto-detection | Both document no-code field setup; no cross-product ease ranking is claimed. |
+| Multi-page work | Subpage enrichment, pagination, and infinite scroll | Pagination, infinite scroll, versioned scrapers, and rollback | Both document multi-page collection; Crawley Cloud additionally publishes scraper-version rollback. |
+| Automation | Scheduled scraping and monitoring | Cron schedules, run diffs, and breakage or drift alerts | Crawley Cloud has the more explicit published operational-control set; this is a feature-scope conclusion, not a reliability result. |
+| Programmatic use | Open API, asynchronous batches, webhooks, CLI, and MCP server | REST, Python SDK, CLI, and webhooks | Both support programmatic workflows; Thunderbit publishes MCP, while Crawley Cloud publishes object-storage datasets. |
+| Output and storage | Excel, Google Sheets, Airtable, Notion, and CSV | CSV, XLSX, JSON, JSONL, XML, API access, and object storage | Thunderbit is the direct fit for its listed business destinations; Crawley Cloud is the direct fit for a file/API/object-storage delivery design. |
+| AI extraction | AI-suggested fields in the extension and schema-based API extraction | Natural-language extraction to JSON and page-to-Markdown output | Both publish AI-assisted extraction; current sources do not establish a quality winner. |
 
-**Table sources:** [Thunderbit’s Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp), [Thunderbit pricing and developer links](https://thunderbit.com/pricing), and Crawley Cloud’s [product](https://crawleycloud.com/#features), [API](https://crawleycloud.com/#api), and [pricing](https://crawleycloud.com/#pricing) sections. These are vendor-documented capabilities, not independently benchmarked performance results.
+**Table sources:** [Thunderbit Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp), [Thunderbit API](https://thunderbit.com/docs/introduction), [Thunderbit CLI](https://thunderbit.com/docs/cli), [Thunderbit MCP](https://thunderbit.com/docs/mcp), [Crawley Cloud features](https://crawleycloud.com/#features), and [Crawley Cloud API](https://crawleycloud.com/#api). The table compares published capability scope, not a same-site performance benchmark.
 
-The table intentionally does not rank feature quality. Documentation tells us that a capability is advertised; it does not prove equal performance under a particular website’s markup, access rules, or bot controls. (That last part is where most “X vs Y” posts quietly wave their hands.)
+## Evidence-based analysis: choose by operating model
 
-### Evidence limits that remain
+This analysis applies a two-gate routing method to documented requirements: first, whether a hosted recurring job needs Crawley Cloud's published operational controls; second, when that is not required, whether direct export to Thunderbit's listed business applications is non-negotiable. Evidence inputs were fact-checked on July 28, 2026.
 
-- **Normalized cost is unknown:** confirm both products’ current billing units, plan entitlements, overages, and the cost of the same representative workload; the captured sources do not support a cheaper-product conclusion.
-- **Comparative performance and access are unknown:** speed, accuracy, completeness, reliability, and access to a particular protected site require a saved same-site test on an authorized target.
-- **Production constraints require confirmation:** verify authentication, rate limits, retention, alert routing, support, and required feature availability on the current plan before deployment.
+Apply the hosted-control gate first. It is true only when the recurring job requires one or more documented Crawley Cloud controls: cron scheduling, retries, throttling, run diffs, selector or data-drift alerts, object-storage datasets, REST, a Python SDK, CLI, or webhooks. When that gate is false, apply the business-application gate: it is true only when direct delivery to Google Sheets, Airtable, or Notion is non-negotiable.
 
-## Pricing: compare billing models only after you define the workload
+| Hosted-control requirement | Direct business-application requirement | Evidence-based routing result |
+|---|---|---|
+| Yes | No | **Choose Crawley Cloud.** A documented hosted recurring-job control is mandatory. |
+| No | Yes | **Choose Thunderbit.** Direct business-application delivery is mandatory and no hosted-control requirement differentiates the choice. |
+| Yes | Yes | **No single-product recommendation is supported by this evidence set.** This is a one-product scope mismatch in the documented surfaces, not a claim that a combined workflow is impossible. |
+| No | No | **Both remain eligible on documented surfaces.** No performance or price winner is supported. |
 
-Crawley Cloud’s [pricing information on its homepage](https://crawleycloud.com/#pricing) says the Free plan includes **5,000 items per month** and paid plans start at **$9/month**, with no credit card required for the free tier. Treat that as a dated vendor statement, not a permanent rate card; confirm current plan terms, overages, and what counts as an item before purchasing.
+Result: a hosted-control requirement routes to Crawley Cloud, while a direct-business-application requirement without that control requirement routes to Thunderbit; a workflow requiring both is a one-product scope mismatch in this evidence set.
 
-Thunderbit’s public [pricing page](https://thunderbit.com/pricing) makes the API and Business offering visible, but the source reviewed for this article did not expose current plan-card prices or credit quantities in its text response. That means a fair cost comparison cannot be calculated from the captured evidence. Do not turn this gap into a guessed “cheaper” conclusion.
+Limitation: the sources do not establish connector interoperability, implementation depth, speed, accuracy, reliability, access success, or an equal-workload price winner. This method uses vendor-published capabilities only; it is not a product test, dataset, or human expert opinion.
 
-The practical way to compare price is to write down a representative month: pages or records, subpages, rendering needs, schedule frequency, exports, API calls, and the people who need access. Then verify the unit each plan bills. A cheap-looking monthly figure can be irrelevant if it uses the wrong unit for your workload.
+Decision consequence: treat the true/true case as no evidence-supported single-product recommendation and the false/false case as both eligible, rather than inventing a performance or price tiebreaker.
 
-## When Thunderbit is the workflow to evaluate first
+**Analysis inputs:** [Thunderbit Chrome Web Store listing](https://chromewebstore.google.com/detail/thunderbit-ai-web-scraper/hbkblmodhbmcakopmmfbaopfckopccgp), [Thunderbit pricing](https://thunderbit.com/pricing), [Crawley Cloud features](https://crawleycloud.com/#features), and [Crawley Cloud API](https://crawleycloud.com/#api).
 
-Thunderbit is a sensible first evaluation when all or most of the following are true:
+## Pricing: current list prices and published usage units
 
-- A business user is already working in Chrome and wants structured data without a crawler project.
-- The data needs to land in a spreadsheet or a listed connected tool such as Airtable or Notion.
-- The immediate task involves extracting a table, enriching it with linked subpages, or working through pagination.
-- The team values an AI-assisted, browser-level setup path over configuring a hosted crawl service.
+Thunderbit's [pricing page](https://thunderbit.com/pricing) publishes the plan data below and states that annual-plan credits are supplied upfront.
 
-The trade-off is architectural. A browser-oriented workflow may be the wrong primary surface if the requirement is unattended server-side operation, a specific storage destination, or tightly controlled API-first orchestration. Verify those requirements against the current product documentation and plan before deciding.
+| Thunderbit plan | Published included usage | Monthly price | Annual price |
+|---|---:|---:|---:|
+| Free | 6 pages | $0 | — |
+| Starter | Monthly plan: 500 credits; annual plan: 5,000 credits upfront | $15/month | $108/year ($9/month equivalent) |
+| Pro Tier 1 | Monthly plan: 3,000 credits; annual plan: 30,000 credits upfront | $38/month | $288/year |
+| Pro Tier 2 | Monthly plan: 6,000 credits; annual plan: 60,000 credits upfront | $75/month | $576/year |
 
-## When Crawley Cloud is the workflow to evaluate first
+Thunderbit's pricing FAQ defines one standard output row as one credit and one output row with subpage scraping as two credits. On that published unit, the Starter monthly quota represents up to 500 standard output rows or 250 output rows with subpage scraping, before other credit-consuming operations.
 
-Crawley Cloud is a sensible first evaluation when these requirements are central:
+Crawley Cloud's [pricing section](https://crawleycloud.com/#pricing) says its Free plan includes **5,000 items per month** with no credit card and that paid plans start at **$9/month**. The cited public homepage does not define an item or expose the paid tier's included item quota.
 
-- The crawl should run on hosted infrastructure rather than depend on a user’s browser session.
-- The team needs an API, SDK, CLI, webhook, or stored-dataset path as part of the delivery design.
-- The job needs documented rendering, proxy, geo-targeting, retry, throttling, schedule, diff, or alert controls.
-- The output is better expressed as a data feed or object-storage dataset than as a one-off spreadsheet.
+**Cost answer:** Crawley Cloud advertises paid plans from $9/month. Thunderbit Starter is $15 monthly or $108/year ($9/month equivalent). These displayed figures do not establish an equal-workload cost winner: Thunderbit uses row-based credits and supplies annual credits upfront, while Crawley Cloud's cited page does not define an item or expose the paid tier's included item quota.
 
-The trade-offs matter here too. A hosted platform can introduce setup, governance, billing, and operational decisions that are unnecessary for an ad-hoc browser task. And public feature descriptions are not a substitute for a target-specific proof of access. Crawley Cloud itself says users are responsible for respecting site terms and applicable laws in its [FAQ](https://crawleycloud.com/#faq).
+## Decision boundaries
 
-## A better way to choose: run a small authorized pilot
-
-For a production decision, test both products only on websites and data you are authorized to collect. Record the same inputs for each option:
-
-- Target URLs and whether they require a login.
-- Static versus JavaScript-rendered content.
-- Fields, pagination, subpage steps, and expected record count.
-- Output destination and any transformations downstream.
-- Scheduling, alerting, API, storage, and data-governance needs.
-- Errors encountered and the billing unit consumed.
-
-That produces a useful decision record. A generic benchmark does not. A product can be excellent for one workflow and a poor fit for another—especially when websites change their markup or access controls.
+The published sources resolve product surface, capability scope, output paths, usage units, and list-price facts. They do not resolve which product is faster, more accurate, more reliable, or more successful against a protected website, and this article makes none of those claims. Crawley Cloud's [FAQ](https://crawleycloud.com/#faq) states that users are responsible for site terms and applicable law; this is a usage boundary, not legal advice.
 
 ## Final take
 
-Thunderbit and Crawley Cloud overlap in no-code web-data collection, but their documented centers of gravity differ. Thunderbit is worth evaluating for browser-led, AI-assisted extraction and business-data export. Crawley Cloud is worth evaluating for hosted crawling with a published operational and API surface.
+Choose **Thunderbit** when the task starts in Chrome and needs AI-assisted tabular extraction with direct export to Excel, Google Sheets, Airtable, Notion, or CSV. Choose **Crawley Cloud** when recurring collection must run as a hosted job with schedules, diffs, alerts, object storage, REST, a Python SDK, CLI, or webhooks.
 
-Choose based on the workflow you actually need, not a universal “best scraper” slogan. Confirm time-sensitive product terms with [Thunderbit’s current pricing information](https://thunderbit.com/pricing) and [Crawley Cloud’s current product and pricing page](https://crawleycloud.com/) before you buy or deploy.
+For price, Crawley Cloud advertises paid plans from **$9/month**, while Thunderbit Starter is **$15 monthly or $108/year ($9/month equivalent)**. No normalized price winner is supported because the billing periods, included quotas, and usage units differ. No comparative performance conclusion is made.
