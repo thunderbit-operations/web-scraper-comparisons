@@ -44,16 +44,6 @@ Those are vendor-documented capabilities, not a universal guarantee. Login requi
 
 Thunderbit’s [pricing page](https://thunderbit.com/pricing) presents monthly and yearly options, states that yearly billing saves 20%, and uses a credit-based model. This article does not quote a dollar amount or allowance because those terms are time-sensitive.
 
-## Original decision model: match the task before the feature list
-
-**本文分析（OM-001）**: For this comparison, classify the job by its first required transformation, then select the narrowest documented workflow that completes it:
-
-1. **Table-first task:** the source already exposes a table or repeating list, and the destination is a spreadsheet or clipboard. Table Capture has the closer documented fit because its core workflow, test page, and export features all start from that structure.
-2. **Schema-first task:** the source is a directory, product-card page, mixed layout, PDF, or image, and the user must define fields. Thunderbit has the closer documented fit because its listing explicitly combines AI field suggestions with broader source types.
-3. **Enrichment or recurring task:** the job must follow detail links, traverse pagination/infinite scroll, or run on a schedule. Thunderbit has the closer documented fit because those workflows are explicitly listed; the reviewed Table Capture sources do not document matching features.
-
-This model is not a benchmark and does not infer accuracy. Its decision value is that it separates the initial data shape from downstream features, so a buyer can choose on the documented workflow requirement that determines setup.
-
 ## When Table Capture is the better fit
 
 ### You need a visible table in a spreadsheet
