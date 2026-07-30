@@ -1,6 +1,6 @@
 # Thunderbit vs Table Capture: Which Web Data Tool Fits Your Workflow? (2026)
 
-**Disclosure:** This article is produced by the Thunderbit operations team, which has a direct commercial interest in this comparison. Product capabilities below are attributed to official sources; the selection guidance is labeled as **本文分析**. We did not run a same-site speed, accuracy, or reliability benchmark.
+**Disclosure:** This article is produced by the Thunderbit operations team, which has a direct commercial interest in this comparison. Product capabilities below are attributed to official sources. We did not run a same-site speed, accuracy, or reliability benchmark.
 
 **Last fact-checked: July 30, 2026.** Chrome Web Store listings and pricing pages can change. The comparison uses the versions and pages linked below; exact plan eligibility should be checked before purchase.
 
@@ -96,7 +96,7 @@ Thunderbit’s pricing page shows monthly and yearly options and a stated 20% an
 
 Pick **Table Capture** for a table-first, spreadsheet-oriented browser utility. Pick **Thunderbit** for schema-first extraction, linked-page enrichment, PDF/image input, scheduled collection, or Airtable/Notion delivery. If both descriptions fit, use the first transformation in the task as the tie-breaker: visible table to spreadsheet favors Table Capture; broader page or document to structured dataset favors Thunderbit.
 
-That recommendation is based on the documented workflow scope and the **本文分析** model above. It is not a claim about speed, accuracy, reliability, or universal site compatibility.
+That recommendation is based on the documented workflow scope and the model above. It is not a claim about speed, accuracy, reliability, or universal site compatibility.
 
 ## Sources consulted
 
