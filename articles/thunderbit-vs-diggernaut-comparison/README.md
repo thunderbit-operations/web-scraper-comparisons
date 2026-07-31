@@ -1,107 +1,109 @@
-# Thunderbit vs Diggernaut: An Evidence-Based Comparison (2026)
+# Thunderbit vs. Diggernaut: Which Web Scraper Fits Your Workflow? (2026)
 
-**Disclosure:** This article is produced by the Thunderbit operations team, so we have a commercial interest in the comparison. We distinguish verified facts from opinions and link the sources used for product claims.
+**Disclosure:** Thunderbit publishes this comparison and has a commercial interest in the outcome. Product capabilities, prices, and product-status signals below are attributed to the vendors’ public materials; no independent performance benchmark was conducted.
 
-**Last verified: 2026-07-24**
+Last fact-checked: July 31, 2026.
 
-Thunderbit and Diggernaut can both turn webpages into structured data, but they start from different operating models. Diggernaut documents a cloud scraping and ETL service built around reusable “diggers,” with visual and Meta-Language paths. Thunderbit positions its product around AI-assisted field selection for business users, plus a schema-directed API for developers.
+## Short answer
 
-This is not a hands-on benchmark. We did not measure accuracy, speed, support response time, or reliability on the same targets. The useful question is which documented workflow fits the job your team needs to own.
+Choose **Thunderbit** when the job owner needs AI-guided field selection, a browser-oriented no-code workflow, or a URL-and-schema API that can send results into operational tools such as Google Sheets, Airtable, and Notion. Thunderbit describes field inference, pagination handling, and those destinations in its product materials; its API documents Distill for cleaned content and Extract for schema-directed structured data.[5][6]
 
-## The short answer
+Choose **Diggernaut** when the job calls for a reusable **digger**, a point-and-click extractor alongside a Meta-Language path, or the documented option to compile a digger for local execution. Diggernaut documents CSV, XLS, JSON, and REST API outputs for its cloud service and presents Visual Extractor, Meta-Language, and REST API as product surfaces.[1][2][3]
 
-Evaluate **Thunderbit** first when the owner of the job wants an AI-guided path from a page to a business workflow. Thunderbit’s public materials describe field inference, pagination support, exports to destinations such as Google Sheets, Airtable, and Notion, plus an Open API.
+For published entry-subscription price, Diggernaut’s X-Small plan is lower at $9.99 per month than Thunderbit API Starter’s stated $16 per month on annual billing. That is **not** a cross-product cost winner: Diggernaut measures HTTP page requests, while Thunderbit API charges units that vary by operation.[4][7]
 
-Evaluate **Diggernaut** when a reusable digger, a visual extractor, a configuration-oriented workflow, or compiled local execution is important. Its public materials describe cloud diggers, a Visual Extractor, Meta-Language, REST API, and structured output.
+## Scope of this comparison
 
-Neither option should be chosen from a marketing table alone. Validate permissions, data quality, retries, monitoring, and cost against the specific sites and records you need.
+These selection rules map stated workflow requirements to capabilities documented by each vendor. They are not a performance ranking and do not assert that either product is faster, more reliable, or cheaper for every workload; the cited materials are vendor product documentation and price pages, not an independent benchmark.[1][2][4][5][6][7]
 
-## What Diggernaut publicly documents
+## Decision summary
 
-[Diggernaut’s home page](https://www.diggernaut.com/) describes a cloud service for web scraping, data extraction, and ETL. Its basic unit is a **digger**, which can normalize extracted data and expose it as CSV, XLS, JSON, or through a REST API. The site says a digger can work across multiple pages or websites when root objects share a structure.
+| If this is your deciding requirement | Start with | Why |
+|---|---|---|
+| A business user should choose fields and move data into common work tools | Thunderbit | Its public materials describe AI-assisted field inference, pagination, and exports to Google Sheets, Airtable, and Notion.[5] |
+| A developer wants URL-plus-output-schema extraction | Thunderbit | Its API documents Extract for a URL plus JSON Schema and Distill for cleaned content.[6] |
+| A team owns reusable scraping configurations or wants explicit extractor logic | Diggernaut | Diggernaut centers the reusable digger and documents Meta-Language, Visual Extractor, and a REST API.[1][2] |
+| Local execution is a firm architecture requirement | Diggernaut | Diggernaut says compiled diggers can run locally; this is the documented option in this comparison.[1] |
+| You are comparing only the lowest published paid subscription | Diggernaut | X-Small is listed at $9.99/month; Thunderbit API Starter is listed at $16/month with annual billing.[4][7] |
 
-The product has more than one authoring path. The [developer hub](https://www.diggernaut.com/dev/) points to a Visual Extractor, Meta-Language, REST API, ready-made scrapers, and input/output automation. The free [Excavator application](https://www.diggernaut.com/excavator/) is described as a point-and-click visual extractor, with downloads for Windows, Linux, and macOS.
+## What Diggernaut documents
 
-That nuance matters. It would be inaccurate to say Diggernaut requires code: it documents a visual route. A fairer statement is that its advanced documented path is configuration- and logic-oriented, whereas Thunderbit’s public positioning centers AI field inference.
+Diggernaut describes itself as a cloud web-scraping, data-extraction, and ETL service. Its basic reusable unit is a *digger*, and its homepage says a digger can extract data from multiple pages or sites when their root objects share a structure. The same page lists CSV, XLS, JSON, and REST API delivery options.[1]
 
-The Excavator page lists a public Windows release dated July 20, 2020. That is evidence about a public download, not evidence that the Diggernaut cloud service is abandoned. The live home page, pricing page, developer hub, account links, and service-management link are observable support signals; release cadence, active users, and support response times were not independently verified.
+There is more than one way to author a Diggernaut workflow. Its developer hub lists Visual Extractor, Meta-Language, REST API, ready-made scrapers, and input/output automation. The separate Excavator application is described as a point-and-click visual extractor and offers downloads for Windows, Linux, and macOS.[2][3]
 
-## What Thunderbit publicly documents
+That means “Diggernaut requires coding” would be inaccurate. The more precise decision is this: choose its visual route when the extractor is straightforward; choose its configuration-oriented digger model when reusable logic and explicit control matter more than an AI-guided field-selection flow.
 
-[Thunderbit’s product materials](https://thunderbit.com/about-us) describe an AI-assisted, no-code workflow: specify or review desired fields, let the product infer structure and pagination, then send results to destinations including Google Sheets, Airtable, or Notion. These are vendor claims, not independently measured success rates.
+The Excavator page lists a Windows release dated July 20, 2020. That date describes a desktop release, not the health of Diggernaut’s cloud service. Its live homepage, developer hub, pricing page, account links, and service-management link are current public availability signals; they do not establish comparative reliability, support responsiveness, or user adoption.[1][2][3][4]
 
-For developers, the [Thunderbit Open API documentation](https://thunderbit.com/docs/introduction) documents **Distill** for cleaned Markdown-like content and **Extract** for URL-plus-JSON-Schema structured data. It also documents asynchronous batch jobs and links to CLI and MCP tooling.
+## What Thunderbit documents
 
-The difference is therefore one of abstraction. Diggernaut centers a reusable digger and its configuration; Thunderbit’s API centers a URL plus the requested output shape. A team with established scraper configurations may prefer explicit logic. A team with ad-hoc structured extraction needs may prefer a schema-oriented API.
+Thunderbit describes an AI-assisted, no-code workflow in which a user specifies or reviews desired fields and the product infers page structure and pagination. Its product materials also list Google Sheets, Airtable, and Notion as destinations. These are vendor-documented capabilities, not independently measured success rates.[5]
+
+For developers, Thunderbit’s Open API documentation describes two distinct operations: **Distill**, which returns cleaned Markdown-style page content, and **Extract**, which takes a URL plus JSON Schema for structured output. The same documentation describes asynchronous batch processing and links to CLI and MCP tooling.[6]
+
+The practical distinction in the documented materials is the abstraction a team keeps: Diggernaut describes a reusable digger and configuration paths, while Thunderbit documents a page URL plus a desired output shape for its API. When a business or operations team requires AI-guided field selection and destinations such as Google Sheets, Airtable, or Notion, Thunderbit’s documented workflow fits that stated requirement. When a team requires reusable scraper configuration and explicit extractor logic, Diggernaut’s documented digger model fits that stated requirement.[1][2][5][6]
 
 ## Feature comparison
 
-| Question | Thunderbit | Diggernaut | What a pilot should confirm |
-|---|---|---|---|
-| Primary documented workflow | AI-assisted browser workflow and JSON-Schema API extraction | Visual Extractor plus Meta-Language and REST API | Can the workflow express your fields and navigation? |
-| Visual authoring | Thunderbit positions field suggestion/review as its no-code path | Excavator is documented as point-and-click | Which interface can the job owner maintain? |
-| Programmatic surface | Open API, CLI, and MCP documentation | REST API and Meta-Language documentation | Authentication, quotas, error handling, and output contracts |
-| Documented output | Business destinations plus structured API data or cleaned content | CSV, XLS, JSON, and REST API | Does it reach downstream systems without fragile glue? |
-| Local execution | Not assessed in this review | Diggernaut says compiled diggers can run locally | Is local execution a policy or residency requirement? |
-| Protected/dynamic targets | Thunderbit documents rendering, proxy rotation, geo-routing, and anti-bot handling for its API | No like-for-like conclusion made here | Test representative target pages and failure modes |
+| Question | Thunderbit | Diggernaut |
+|---|---|---|
+| Primary documented workflow | AI-assisted browser workflow and schema-directed API extraction.[5][6] | Reusable diggers, Visual Extractor, Meta-Language, and REST API.[1][2] |
+| Visual authoring | Product materials describe field selection or review in a no-code workflow.[5] | Excavator is documented as point-and-click.[3] |
+| Programmatic surface | Open API, CLI, and MCP documentation.[6] | REST API and Meta-Language documentation.[2] |
+| Documented output | Google Sheets, Airtable, Notion, cleaned content, or structured API output.[5][6] | CSV, XLS, JSON, and REST API.[1] |
+| Local execution | This comparison makes no local-execution claim. | Compiled diggers can run on a local machine or server.[1] |
 
-The table is deliberately cautious. A vendor’s documented rendering or anti-bot capability is a capability to trial, not proof of a comparative win.
+## Pricing: compare the meter before the price
 
-## Pricing: do not treat units as interchangeable
+Diggernaut’s pricing page lists X-Small at **$9.99/month** for 10 projects, 50 diggers, and 50,000 page requests; Small at **$29.99/month** for 200,000 requests; and Medium at **$59.99/month** for 600,000 requests. Diggernaut defines a page request as an HTTP request made by a scraper, including a fetched page, AJAX call, document, or image.[4]
 
-Diggernaut’s [pricing page](https://www.diggernaut.com/pricing/) lists request-based plans. At verification, X-Small was listed at **$9.99/month** for 10 projects, 50 diggers, and 50,000 page requests; Small at **$29.99/month** for 200,000 requests; and Medium at **$59.99/month** for 600,000 requests. The page defines a page request as an HTTP request issued by a scraper, and notes that data retention depends on the plan.
+Thunderbit API pricing lists a one-time free allowance of 600 units, with **Distill at 1 unit per page** and **Extract at 20 units per page**. It lists Starter at **$16/month on annual billing** for 60,000 annual units and Pro 1 at **$40/month on annual billing** for 600,000 annual units.[7]
 
-The same page shows a $0 PAYG entry with zero page requests. We would not call that a usable free scraping allowance without confirmation from Diggernaut.
+| Pricing question | Direct answer |
+|---|---|
+| Which listed entry subscription costs less? | Diggernaut X-Small: $9.99/month, versus Thunderbit API Starter: $16/month on annual billing.[4][7] |
+| Which one is cheaper for a specific scraping job? | The published meters do not map one-to-one: Diggernaut counts HTTP page requests, while Thunderbit uses operation-dependent API units. A universal cost winner is therefore not established by the price pages alone.[4][7] |
+| When is Thunderbit’s API meter especially relevant? | When a job uses Extract rather than Distill: Extract is listed at 20 units per page and Distill at 1 unit per page.[7] |
 
-Thunderbit’s public [API pricing](https://thunderbit.com/web-scraper-api) uses a separate unit system. At verification, it listed a one-time free API allowance of 600 units; Distill at 1 unit per page; and Extract at 20 units per page. It also listed annual-billing examples of Starter at $16/month for 60,000 annual units and Pro 1 at $40/month for 600,000 annual units.
+This entry-subscription comparison pairs Diggernaut’s cloud X-Small plan with Thunderbit’s API Starter plan; it does not compare every product surface offered by either vendor. For an API workflow, use the documented operating model first and compare the published meter only within its stated unit definition.[4][7]
 
-| Cost question | Diggernaut | Thunderbit API | Why a direct price verdict fails |
-|---|---|---|---|
-| Metered quantity | Page requests | API units; Distill and Extract differ | The billable operations are not equivalent |
-| Entry paid example | X-Small: $9.99/month | Starter annual example: $16/month | Billing period and included work differ |
-| Free-looking option | $0 PAYG with 0 listed requests | 600 one-time units | Neither number predicts your job cost |
-| Sensible comparison | Cost per accepted record | Cost per accepted record | Review, retries, and delivery matter too |
-
-Do not mix Thunderbit API units with its browser-product pricing. First decide which product surface will run the job, then model actual URLs, record volume, rendering needs, retries, review time, and frequency.
-
-## When each product may fit
-
-**Diggernaut may fit** a team that wants a reusable digger model, a configuration-oriented workflow, or the local/cloud architecture it documents. Its limitations and trade-offs are also practical: the team should decide whether Visual Extractor or Meta-Language covers the job, verify current support expectations, and model page-request usage and retention.
-
-**Thunderbit may fit** a business-led workflow that values AI-guided field selection and direct movement of results into working tools. Its limitations and trade-offs are equally real: vendor claims about semantic extraction and protected targets still need target-site validation, and a schema-directed API is not automatically a substitute for every deeply customized scraper configuration.
-
-The recommendation is conditional, not universal: start with Thunderbit for AI-guided extraction workflows; start with Diggernaut for digger/configuration or documented local-execution requirements.
-
-## A practical pilot checklist
-
-1. Pick three permitted, representative pages: a normal listing, a multi-record or paginated page, and the hardest target you are allowed to access.
-2. Define acceptance before extracting: required fields, allowed blanks, duplicate handling, freshness, and the reviewer.
-3. Use the intended production workflow. For Diggernaut, choose Excavator, Meta-Language, or both; for Thunderbit, choose browser workflow or API.
-4. Record actual consumption, retries, review time, and records accepted by your quality rules.
-5. Confirm delivery into the real downstream system: Diggernaut’s CSV/XLS/JSON/API output or Thunderbit’s business destinations/API output.
-6. Check retention, access controls, local-execution needs, monitoring, and support expectations before making the job recurring.
-7. Review target-site terms and permissions. A technically successful scrape is not permission to collect or use data.
-
-## FAQs
-
-### Is Diggernaut still active in 2026?
-
-Diggernaut’s [home page](https://www.diggernaut.com/), [developer hub](https://www.diggernaut.com/dev/), and pricing page were available when this article was verified. Its Excavator page lists a public 2020 Windows release. That is not enough evidence to label the wider service active, inactive, or unsupported; verify support and compatibility during your own evaluation.
+## Frequently asked questions
 
 ### Does Diggernaut require coding?
 
-Not categorically. Diggernaut documents both a point-and-click Visual Extractor and a Meta-Language path for scraper logic. The relevant question is whether the visual path covers your targets and whether your team can own the configuration path when it does not.
+No. Diggernaut documents both the point-and-click Excavator/Visual Extractor route and the Meta-Language route. Use Diggernaut when that combination of visual authoring and configurable diggers matches the workflow your team intends to own.[2][3]
 
 ### Does Thunderbit have an API?
 
-Yes. Thunderbit documents Distill for cleaned content and Extract for JSON-Schema structured data, along with batch jobs and CLI/MCP tooling in its [Open API documentation](https://thunderbit.com/docs/introduction). Check the current documentation and pricing before using it in a production integration.
+Yes. Thunderbit documents Distill for cleaned content, Extract for JSON-Schema structured data, and asynchronous batch jobs, with CLI and MCP links in the Open API documentation.[6]
 
-### Which is cheaper?
+### Is Diggernaut still active in 2026?
 
-There is no defensible one-line answer. Diggernaut meters page requests; Thunderbit’s API meters units differently. Use the public [Diggernaut pricing](https://www.diggernaut.com/pricing/) and [Thunderbit API pricing](https://thunderbit.com/web-scraper-api) pages to model a representative workload and compare cost per accepted record.
+Its homepage, developer hub, and pricing page were reachable on the fact-check date, and its Excavator page shows a Windows release dated July 20, 2020. Those facts support that public product materials and a desktop download are available; they do not prove a service-level comparison with Thunderbit.[1][2][3][4]
+
+### Which product should I choose?
+
+Choose **Thunderbit** when AI-guided field selection, operational destinations, or a schema-directed API are firm requirements. Choose **Diggernaut** when reusable diggers, Visual Extractor plus Meta-Language, or documented local execution are firm requirements. For the narrow published entry-subscription comparison—Diggernaut cloud X-Small versus Thunderbit API Starter—Diggernaut lists the lower monthly figure; that result does not establish lower total workload cost because the published meters differ.[1][2][4][5][6][7]
 
 ## Verdict
 
-For an AI-guided, business-user-oriented path from page to usable data, Thunderbit is the sensible product to evaluate first. For a reusable digger model, Visual Extractor plus Meta-Language, or the documented option of compiled local execution, Diggernaut deserves a place in the evaluation.
+Start with **Thunderbit** when the requirement is an AI-guided path from a webpage to operational destinations or schema-directed API output. Start with **Diggernaut** when the requirement is reusable diggers, visual extraction plus configuration, or the documented option of compiled local execution.[1][2][3][5][6]
 
-The deciding evidence should be a short, permission-aware pilot on actual target sites, measured against data quality, operating effort, output delivery, and cost per accepted record.
+For the narrow entry-subscription comparison, Diggernaut’s cloud X-Small plan lists $9.99/month and Thunderbit API Starter lists $16/month on annual billing. That is not a universal workload-cost verdict: Diggernaut bills documented HTTP page requests, while Thunderbit’s API uses operation-dependent units.[4][7]
+
+## References
+
+[1] Diggernaut. “Diggernaut: Turn Website Content into Datasets.” *Diggernaut*. https://www.diggernaut.com/ (accessed July 31, 2026).
+
+[2] Diggernaut. “Developers.” *Diggernaut*. https://www.diggernaut.com/dev/ (accessed July 31, 2026).
+
+[3] Diggernaut. “Excavator: Free Web Scraping Application.” *Diggernaut*. https://www.diggernaut.com/excavator/ (accessed July 31, 2026).
+
+[4] Diggernaut. “Pricing.” *Diggernaut*. https://www.diggernaut.com/pricing/ (accessed July 31, 2026).
+
+[5] Thunderbit. “About Thunderbit.” *Thunderbit*. https://thunderbit.com/about-us (accessed July 31, 2026).
+
+[6] Thunderbit. “Introduction: Thunderbit Open API Documentation.” *Thunderbit*. https://thunderbit.com/docs/introduction (accessed July 31, 2026).
+
+[7] Thunderbit. “Web Scraper API Pricing.” *Thunderbit*. https://thunderbit.com/web-scraper-api (accessed July 31, 2026).
